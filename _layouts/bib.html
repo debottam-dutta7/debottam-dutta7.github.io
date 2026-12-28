@@ -5,8 +5,15 @@
         <!-- Thumbnail -->
         <div class="col-sm-4 paper-thumb">
           {%- if entry.thumbnail %}
+          {%- if entry.thumbnail == 'multibo.png' %}
+          <span class="paper-thumbnail multibo-thumbnail">
+            <img src="{{ entry.thumbnail | prepend: '/assets/img/paper_thumbs/' | relative_url }}"
+                 alt="{{ entry.thumbnail_alt | escape }}">
+          </span>
+          {%- else %}
           <img src="{{ entry.thumbnail | prepend: '/assets/img/paper_thumbs/' | relative_url }}"
-               alt="{{ entry.title }}" class="paper-thumbnail">
+               alt="{{ entry.thumbnail_alt | default: entry.title | escape }}" class="paper-thumbnail">
+          {%- endif %}
           {%- endif %}
         </div>
 

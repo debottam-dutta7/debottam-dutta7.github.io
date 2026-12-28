@@ -639,13 +639,30 @@ footer.sticky-bottom {
         display: flex;
         align-items: center;
         padding-top: 0;
-        img.paper-thumbnail {
+        .paper-thumbnail {
           width: 100%;
           aspect-ratio: 32 / 22;
           object-fit: fill;
           border-radius: 6px;
           background-color: var(--global-bg-color);
           box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15), 0 1px 3px rgba(0, 0, 0, 0.1);
+        }
+        .multibo-thumbnail {
+          position: relative;
+          overflow: hidden;
+          background: white;
+
+          // Frame the right panel of the 1806 × 576 diagram from (1120, 89).
+          img {
+            position: absolute;
+            right: 0;
+            top: -18.87%;
+            width: 263.27%;
+            max-width: none;
+            height: auto;
+            // Exclude "time 0" and the adjacent feedback caption.
+            clip-path: polygon(73% 0, 100% 0, 100% 100%, 69.5% 100%, 69.5% 87%, 0 87%, 0 28%, 73% 28%);
+          }
         }
       }
     }
