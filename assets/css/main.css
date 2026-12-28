@@ -628,6 +628,7 @@ footer.sticky-bottom {
   font-size: 0.85rem;
   color: var(--global-text-color-light);
   line-height: 1.4;
+  text-align: justify;
 }
 .publications ol.bibliography li .tldr p, .publications ol.bibliography li .tldr strong {
   margin: 0;
